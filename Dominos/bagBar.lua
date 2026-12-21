@@ -153,6 +153,10 @@ function BagBar:Reload()
 	end
 
 	if not self.sets.oneBag then
+		-- сумка для реагентов (NOZDOR) — левее 4-й сумки, как на стоковой панели
+		if _G['CharacterReagentBag0Slot'] and IsReagentBagSupported and IsReagentBagSupported() then
+			table.insert(self.bags, _G['CharacterReagentBag0Slot'])
+		end
 		table.insert(self.bags, _G['CharacterBag3Slot'])
 		table.insert(self.bags, _G['CharacterBag2Slot'])
 		table.insert(self.bags, _G['CharacterBag1Slot'])
@@ -170,6 +174,8 @@ end
 function BagBar:AddButton(i) 
 	local b = self.bags[i]
 	b:SetParent(self.header)
+	-- стоковая панель может держать кнопки сумок в своём масштабе
+	b:SetScale(1)
 	b:Show()
 	self:SkinButton(b)
 
