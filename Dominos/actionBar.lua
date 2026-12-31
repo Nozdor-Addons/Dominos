@@ -611,7 +611,7 @@ do
 			elseif class == 'WARLOCK' then
 				ConditionSlider_New(p, '[form:2]', GetSpellInfo(47241))
 			elseif class == 'DEMONHUNTER' then
-				ConditionSlider_New(p, '[form:1]', GetSpellInfo(191427) or GetSpellInfo(371710))
+				ConditionSlider_New(p, '[form:1]', GetSpellInfo(371099) or GetSpellInfo(371710))
 			end
 		end
 	end

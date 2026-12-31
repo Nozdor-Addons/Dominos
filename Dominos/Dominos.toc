@@ -6,6 +6,7 @@
 ## SavedVariables: DominosDB, DominosVersion
 ## OptionalDeps: Ace3, LibKeyBound-1.0, ButtonFacade
 ## X-Nozdor-DemonHunter: 1
+## X-Nozdor-Monk: 1
 embeds.xml
 localization.xml
 Dominos.lua
